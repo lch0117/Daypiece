@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー — Daypiece</title>
+<style>
+  :root { color-scheme: light dark; --accent: #14B8A6; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+         line-height: 1.75; background: Canvas; color: CanvasText; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 56px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .date { opacity: .7; margin: 0 0 24px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  code { font-size: .92em; }
+  .langs { font-size: .9rem; margin: 0 0 20px; }
+  html:lang(ja) body { font-family: "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", system-ui, sans-serif; }
+  .langs b { font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="langs"><a href="privacy.html" hreflang="ko">한국어</a> · <a href="privacy-en.html" hreflang="en">English</a> · <b>日本語</b></p>
+  <h1>プライバシーポリシー</h1>
+  <p class="date">Daypiece · 施行日 2026年12月21日</p>
+
+  <p>Daypiece（以下「本アプリ」）は、ご自身で書く個人用の日記アプリです。本ポリシーでは、本アプリがどの情報をどこに保存し、どのように使うかを説明します。
+     開発者は独自のサーバーを運営しておらず、利用者の記録を収集したり閲覧したりすることはできません。</p>
+
+  <h2>1. 保存する情報と保存場所</h2>
+  <ul>
+    <li><strong>記録の内容</strong>（ひとこと要約、天気、記録、メモ、文字の書式）：
+      お使いの端末内（Windows はドキュメントフォルダーの <code>Daypiece</code>、Android はアプリの保存領域）に保存されます。</li>
+    <li><strong>Google ドライブ同期</strong>を有効にすると、同じ記録が<strong>利用者ご本人の Google ドライブ</strong>の <code>Daypiece</code> フォルダーにも保存されます。</li>
+    <li><strong>設定</strong>（行間、箇条書きの記号、表示言語など）は各端末内にのみ保存されます。</li>
+  </ul>
+
+  <h2>2. Google アカウントと Google ドライブへのアクセス</h2>
+  <ul>
+    <li>本アプリは Google ログインでドライブ同期の権限を受け取ります。要求する権限は
+      <code>drive.file</code> のみで、<strong>本アプリが作成または開いたファイルにだけ</strong>アクセスでき、ドライブ内のほかのファイルは見られません。</li>
+    <li>ログイン情報（アクセストークン）は端末内にのみ保存され、開発者には送信されません。</li>
+    <li>Google から受け取った情報は同期機能にのみ使い、第三者への提供や広告には使いません。
+      本アプリによる Google API の利用は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>（限定的使用の要件を含む）に従います。</li>
+  </ul>
+
+  <h2>3. 位置情報</h2>
+  <ul>
+    <li>今日の記録の天気を自動で入力するときにのみ、端末のおおよその位置を使います。位置情報の権限を許可しなくても、天気を手で入力して本アプリを使えます。</li>
+    <li>その際、位置の座標が次のサービスに送信されます。
+      <ul>
+        <li><a href="https://api.met.no/">MET Norway（ノルウェー気象研究所）</a> — 現在の天気・気温の取得</li>
+        <li><a href="https://www.bigdatacloud.com/">BigDataCloud</a> — 座標を「東京都渋谷区」のような地名に変換</li>
+      </ul>
+    </li>
+    <li>記録には座標ではなく、<strong>天気・気温・地名（市区町村レベル）</strong>のみが保存されます。本アプリが位置情報を別途収集・追跡することはありません。</li>
+    <li>各サービスでの取り扱いは、それぞれのプライバシーポリシーに従います。</li>
+  </ul>
+
+  <h2>4. 使用しないもの</h2>
+  <p>広告、利用統計・分析ツール、エラーの自動送信ツールは使用しません。利用者の情報を販売したり第三者に提供したりすることはありません。</p>
+
+  <h2>5. 情報の削除</h2>
+  <ul>
+    <li>端末内の記録：本アプリを削除するか、Windows ではドキュメントフォルダーの <code>Daypiece</code> フォルダーを削除してください。</li>
+    <li>ドライブの記録：ご自身の Google ドライブで <code>Daypiece</code> フォルダーを削除してください。</li>
+    <li>ドライブへのアクセス権の取り消し：<a href="https://myaccount.google.com/permissions">Google アカウント → サードパーティ製のアプリとサービス</a>で Daypiece を削除してください。</li>
+  </ul>
+
+  <h2>6. 子どもについて</h2>
+  <p>本アプリは子どもを対象としておらず、子どもの情報を意図的に収集することはありません。</p>
+
+  <h2>7. 変更</h2>
+  <p>本ポリシーを変更する場合は、新しい内容と施行日をこのページに掲載します。
+     本翻訳と韓国語の原文に相違がある場合は、<a href="privacy.html">韓国語版</a>が優先します。</p>
+
+  <h2>8. お問い合わせ</h2>
+  <p><a href="mailto:lch0117@gmail.com">lch0117@gmail.com</a></p>
+
+  <p><a href="index.html">← Daypiece ホーム</a></p>
+</div>
+</body>
+</html>
